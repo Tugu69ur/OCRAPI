@@ -1,0 +1,8 @@
+fastapi==0.133.0
+uvicorn[standard]==0.41.0
+python-multipart==0.0.22
+tensorflow==2.20.0
+numpy==2.4.2
+pandas==3.0.1
+opencv-python-headless==4.13.0.92
+gunicorn==25.1.0
